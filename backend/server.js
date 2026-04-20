@@ -15,7 +15,10 @@ const port = 4000;
 
 //middleware
 app.use(cors({
-    origin: "http://localhost:5173",
+    origin: [
+        'http://localhost:5173', 
+        'https://ai-invoice-generator-five.vercel.app'
+    ],
     credentials: true
 }));
 app.use(clerkMiddleware());
